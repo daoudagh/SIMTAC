@@ -37,7 +37,7 @@ SIMTAC/
 └── .settings/            Eclipse compiler settings
 ```
 
-The project contains research code from multiple contributors as well as third-party components.
+The project contains third-party components.
 
 ## Getting started
 
