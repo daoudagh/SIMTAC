@@ -95,7 +95,3 @@ Antonia Bertolino, Said Daoudagh, Donia El Kateb, Christopher Henard, Yves Le Tr
 - Original Eclipse project snapshot: January 2014.
 - Research publication: 2015.
 - Repository contact: [Said Daoudagh](https://github.com/daoudagh), ISTI-CNR.
-
-## Rights and licensing
-
-The project includes contributions from several researchers and third-party libraries. Applicable rights and licenses must be checked before redistribution. This README does not grant a new license to the software or its dependencies.
